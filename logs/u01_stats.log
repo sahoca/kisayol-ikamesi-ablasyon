@@ -1,0 +1,25 @@
+start 2026-12-04 18:44:29 sample=1.0 fast=False
+{"records": 2540047, "attack": 321283, "normal": 2218764, "official_records": 2540044, "official_attack": 321283, "official_normal": 2218761}
+{"attack_src_hosts": 4, "attack_src_top": {"175.45.176.1": 117908, "175.45.176.3": 106418, "175.45.176.0": 74279, "175.45.176.2": 22678}}
+{"normal_src_hosts": 43, "normal_from_attacker_hosts": 40413, "share_of_all_normal": 0.018214, "share_of_all_records": 0.01591, "share_of_attacker_host_records": 0.111732}
+host x attack_cat
+attack_cat    Analysis  Backdoor   DoS  Exploits  Fuzzers  Generic  Reconnaissance  Shellcode  Worms   total
+srcip                                                                                                       
+175.45.176.0       589       688  5257     11909     6202    45590            3636        365     43   74279
+175.45.176.1      1074      1135  5291     13441     7193    85516            3842        386     30  117908
+175.45.176.2       343       381  2937      8777     5347     1296            3184        363     50   22678
+175.45.176.3       671       125  2868     10398     5504    83079            3325        397     51  106418
+{"attack_flows_from_other_hosts": 0, "other_hosts": {}}
+{"exact_duplicate_rows_all_features": 491431, "duplicate_feature_vectors_conflicting_label": 0}
+{"seed": 0, "feature_set": "A_all_features", "test_rows": 762015, "test_rows_seen_in_train": 165900, "share": 0.2177, "share_attack": 0.7915, "share_normal": 0.1346}
+{"seed": 0, "feature_set": "F_features", "test_rows": 762015, "test_rows_seen_in_train": 172545, "share": 0.2264, "share_attack": 0.7995, "share_normal": 0.1435}
+{"seed": 1, "feature_set": "A_all_features", "test_rows": 762015, "test_rows_seen_in_train": 165609, "share": 0.2173, "share_attack": 0.7896, "share_normal": 0.1345}
+{"seed": 1, "feature_set": "F_features", "test_rows": 762015, "test_rows_seen_in_train": 172414, "share": 0.2263, "share_attack": 0.7979, "share_normal": 0.1435}
+{"seed": 2, "feature_set": "A_all_features", "test_rows": 762015, "test_rows_seen_in_train": 165499, "share": 0.2172, "share_attack": 0.7899, "share_normal": 0.1343}
+{"seed": 2, "feature_set": "F_features", "test_rows": 762015, "test_rows_seen_in_train": 172328, "share": 0.2261, "share_attack": 0.7986, "share_normal": 0.1433}
+{"seed": 3, "feature_set": "A_all_features", "test_rows": 762015, "test_rows_seen_in_train": 165227, "share": 0.2168, "share_attack": 0.7906, "share_normal": 0.1337}
+{"seed": 3, "feature_set": "F_features", "test_rows": 762015, "test_rows_seen_in_train": 172097, "share": 0.2258, "share_attack": 0.799, "share_normal": 0.1428}
+{"seed": 42, "feature_set": "A_all_features", "test_rows": 762015, "test_rows_seen_in_train": 165812, "share": 0.2176, "share_attack": 0.791, "share_normal": 0.1346}
+{"seed": 42, "feature_set": "F_features", "test_rows": 762015, "test_rows_seen_in_train": 172748, "share": 0.2267, "share_attack": 0.7995, "share_normal": 0.1438}
+[{"feature": "ct_srv_src", "mean_attacker_hosts": 15.633, "mean_other_hosts": 7.024}, {"feature": "ct_srv_dst", "mean_attacker_hosts": 15.442, "mean_other_hosts": 7.017}, {"feature": "ct_dst_ltm", "mean_attacker_hosts": 10.321, "mean_other_hosts": 5.523}, {"feature": "ct_src_ltm", "mean_attacker_hosts": 10.803, "mean_other_hosts": 5.532}, {"feature": "ct_src_dport_ltm", "mean_attacker_hosts": 9.995, "mean_other_hosts": 4.747}, {"feature": "ct_dst_sport_ltm", "mean_attacker_hosts": 7.665, "mean_other_hosts": 4.118}, {"feature": "ct_dst_src_ltm", "mean_attacker_hosts": 15.235, "mean_other_hosts": 6.133}]
+done

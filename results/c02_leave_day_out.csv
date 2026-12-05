@@ -1,0 +1,61 @@
+held_out_day,n_test,n_test_attack,cond,model,bal_acc,precision,recall,fpr,f1,tp,fp,tn,fn,roc_auc,pr_auc,fit_s,top5_gain
+SatJun12,133193,2086,A,DT,0.9998,0.9707,1.0,0.0005,0.9851,2086,63,131044,0,0.9998,0.9711,5.6,
+SatJun12,133193,2086,A,XGB,0.5,0.0,0.0,0.0,0.0,0,0,131107,2086,1.0,1.0,3.3,"[('direction', 0.821), ('sourceTCPFlagsDescription', 0.047), ('source', 0.044), ('protocolName', 0.031), ('destinationTCPFlagsDescription', 0.02)]"
+SatJun12,133193,2086,B,DT,0.9998,0.9748,1.0,0.0004,0.9872,2086,54,131053,0,0.9999,0.9886,4.5,
+SatJun12,133193,2086,B,XGB,0.8153,0.9828,0.6309,0.0002,0.7685,1316,23,131084,770,0.9998,0.967,3.1,"[('direction', 0.829), ('sourceTCPFlagsDescription', 0.063), ('protocolName', 0.042), ('destinationTCPFlagsDescription', 0.023), ('stopDateTime', 0.016)]"
+SatJun12,133193,2086,C,DT,0.5001,0.025,0.0005,0.0003,0.0009,1,39,131068,2085,0.0132,0.0157,5.7,
+SatJun12,133193,2086,C,XGB,0.5,0.0,0.0,0.0,0.0,0,0,131107,2086,0.9998,0.9808,3.2,"[('destination', 0.684), ('sourceTCPFlagsDescription', 0.113), ('protocolName', 0.073), ('destinationTCPFlagsDescription', 0.031), ('destinationPort', 0.022)]"
+SatJun12,133193,2086,D,DT,0.4999,0.0,0.0,0.0003,0.0,0,37,131070,2086,0.0095,0.0157,4.8,
+SatJun12,133193,2086,D,XGB,0.5,0.0,0.0,0.0,0.0,0,0,131107,2086,0.9992,0.9162,2.8,"[('appName', 0.395), ('totalSourceBytes', 0.206), ('protocolName', 0.205), ('sourceTCPFlagsDescription', 0.035), ('stopDateTime', 0.032)]"
+SatJun12,133193,2086,E,DT,0.9998,0.9784,1.0,0.0004,0.9891,2086,46,131061,0,0.9999,0.9834,3.3,
+SatJun12,133193,2086,E,XGB,0.9997,0.9635,1.0,0.0006,0.9814,2086,79,131028,0,0.9999,0.9951,3.1,"[('appName', 0.388), ('protocolName', 0.272), ('totalSourceBytes', 0.165), ('sourceTCPFlagsDescription', 0.046), ('sourcePort', 0.039)]"
+SatJun12,133193,2086,F,DT,0.9924,0.9527,0.9856,0.0008,0.9689,2056,102,131005,30,0.9862,0.981,2.2,
+SatJun12,133193,2086,F,XGB,0.9993,0.9161,1.0,0.0015,0.9562,2086,191,130916,0,0.9999,0.9902,2.7,"[('appName', 0.342), ('totalSourceBytes', 0.271), ('sourceTCPFlagsDescription', 0.148), ('destinationTCPFlagsDescription', 0.08), ('protocolName', 0.053)]"
+SunJun13,275528,20358,A,DT,0.5007,0.7778,0.0014,0.0,0.0027,28,8,255162,20330,0.4818,0.0913,3.9,
+SunJun13,275528,20358,A,XGB,0.692,1.0,0.384,0.0,0.5549,7818,0,255170,12540,0.9909,0.9655,2.8,"[('destination', 0.706), ('totalSourceBytes', 0.07), ('sourceTCPFlagsDescription', 0.05), ('destinationPort', 0.046), ('destinationTCPFlagsDescription', 0.038)]"
+SunJun13,275528,20358,B,DT,0.5012,0.8571,0.0024,0.0,0.0047,48,8,255162,20310,0.4823,0.0926,3.7,
+SunJun13,275528,20358,B,XGB,0.5332,0.9985,0.0663,0.0,0.1244,1350,2,255168,19008,0.992,0.9716,3.2,"[('totalDestinationPackets', 0.502), ('destinationPort', 0.21), ('direction', 0.146), ('sourceTCPFlagsDescription', 0.063), ('destinationTCPFlagsDescription', 0.025)]"
+SunJun13,275528,20358,C,DT,0.539,0.9937,0.078,0.0,0.1447,1588,10,255160,18770,0.3825,0.1649,5.4,
+SunJun13,275528,20358,C,XGB,0.5662,1.0,0.1324,0.0,0.2339,2696,0,255170,17662,0.986,0.9322,3.0,"[('destination', 0.67), ('totalSourceBytes', 0.077), ('sourceTCPFlagsDescription', 0.069), ('destinationPort', 0.051), ('destinationTCPFlagsDescription', 0.04)]"
+SunJun13,275528,20358,D,DT,0.5386,0.9949,0.0772,0.0,0.1433,1572,8,255162,18786,0.1545,0.1548,4.7,
+SunJun13,275528,20358,D,XGB,0.5849,1.0,0.1698,0.0,0.2902,3456,0,255170,16902,0.9892,0.9688,3.0,"[('totalDestinationPackets', 0.345), ('destinationPort', 0.207), ('destinationTCPFlagsDescription', 0.158), ('totalSourceBytes', 0.136), ('sourceTCPFlagsDescription', 0.046)]"
+SunJun13,275528,20358,E,DT,0.6822,0.6898,0.3779,0.0136,0.4883,7694,3460,251710,12664,0.4789,0.4569,3.1,
+SunJun13,275528,20358,E,XGB,0.6581,0.6923,0.3278,0.0116,0.445,6674,2966,252204,13684,0.9758,0.7449,3.0,"[('totalDestinationPackets', 0.364), ('destinationPort', 0.262), ('totalSourceBytes', 0.127), ('destinationTCPFlagsDescription', 0.09), ('sourceTCPFlagsDescription', 0.064)]"
+SunJun13,275528,20358,F,DT,0.9486,0.8409,0.911,0.0137,0.8746,18546,3508,251662,1812,0.9757,0.9514,2.0,
+SunJun13,275528,20358,F,XGB,0.9667,0.8495,0.9469,0.0134,0.8955,19276,3416,251754,1082,0.9886,0.9695,2.7,"[('totalDestinationPackets', 0.442), ('appName', 0.193), ('totalSourceBytes', 0.118), ('destinationTCPFlagsDescription', 0.112), ('sourceTCPFlagsDescription', 0.068)]"
+MonJun14,171380,3776,A,DT,0.5926,0.4483,0.1904,0.0053,0.2673,719,885,166719,3057,0.4684,0.1011,5.4,
+MonJun14,171380,3776,A,XGB,0.6883,0.666,0.3808,0.0043,0.4846,1438,721,166883,2338,0.9679,0.6903,3.2,"[('direction', 0.896), ('sourceTCPFlagsDescription', 0.062), ('stopDateTime', 0.014), ('destination', 0.006), ('startDateTime', 0.005)]"
+MonJun14,171380,3776,B,DT,0.5932,0.4579,0.1915,0.0051,0.27,723,856,166748,3053,0.4782,0.1042,5.1,
+MonJun14,171380,3776,B,XGB,0.6986,0.6741,0.4015,0.0044,0.5032,1516,733,166871,2260,0.9848,0.5556,3.2,"[('direction', 0.838), ('sourceTCPFlagsDescription', 0.106), ('stopDateTime', 0.02), ('startDateTime', 0.007), ('totalDestinationBytes', 0.006)]"
+MonJun14,171380,3776,C,DT,0.5926,0.462,0.1901,0.005,0.2694,718,836,166768,3058,0.4686,0.1047,5.5,
+MonJun14,171380,3776,C,XGB,0.6827,0.9928,0.3655,0.0001,0.5343,1380,10,167594,2396,0.9797,0.7597,3.0,"[('destination', 0.621), ('sourceTCPFlagsDescription', 0.151), ('protocolName', 0.111), ('destinationPort', 0.022), ('destinationTCPFlagsDescription', 0.02)]"
+MonJun14,171380,3776,D,DT,0.5932,0.4605,0.1915,0.0051,0.2705,723,847,166757,3053,0.4772,0.1031,4.7,
+MonJun14,171380,3776,D,XGB,0.5027,0.0497,0.0095,0.0041,0.016,36,689,166915,3740,0.8429,0.2101,3.1,"[('appName', 0.369), ('protocolName', 0.353), ('totalSourceBytes', 0.154), ('totalDestinationBytes', 0.021), ('sourceTCPFlagsDescription', 0.021)]"
+MonJun14,171380,3776,E,DT,0.6987,0.6751,0.4017,0.0044,0.5037,1517,730,166874,2259,0.6773,0.2859,3.2,
+MonJun14,171380,3776,E,XGB,0.7101,0.6526,0.4253,0.0051,0.515,1606,855,166749,2170,0.7176,0.3926,2.9,"[('appName', 0.442), ('protocolName', 0.233), ('totalSourceBytes', 0.17), ('sourcePort', 0.044), ('sourceTCPFlagsDescription', 0.027)]"
+MonJun14,171380,3776,F,DT,0.71,0.6824,0.4245,0.0045,0.5234,1603,746,166858,2173,0.7325,0.3366,2.1,
+MonJun14,171380,3776,F,XGB,0.7267,0.6114,0.46,0.0066,0.525,1737,1104,166500,2039,0.8382,0.3528,2.9,"[('appName', 0.428), ('totalSourceBytes', 0.289), ('sourceTCPFlagsDescription', 0.128), ('totalDestinationBytes', 0.055), ('destinationTCPFlagsDescription', 0.036)]"
+TueJun15,571698,37460,A,DT,0.5007,0.1441,0.0022,0.0009,0.0044,84,499,533739,37376,0.9651,0.5243,4.1,
+TueJun15,571698,37460,A,XGB,0.5011,0.931,0.0022,0.0,0.0043,81,6,534232,37379,0.8839,0.3564,2.8,"[('appName', 0.534), ('direction', 0.238), ('protocolName', 0.051), ('sourceTCPFlagsDescription', 0.046), ('sourcePort', 0.039)]"
+TueJun15,571698,37460,B,DT,0.5008,0.1967,0.0022,0.0006,0.0044,84,343,533895,37376,0.9633,0.5254,3.6,
+TueJun15,571698,37460,B,XGB,0.5011,1.0,0.0022,0.0,0.0044,82,0,534238,37378,0.9161,0.2915,2.8,"[('appName', 0.657), ('direction', 0.123), ('protocolName', 0.079), ('sourceTCPFlagsDescription', 0.041), ('sourcePort', 0.035)]"
+TueJun15,571698,37460,C,DT,0.5007,0.1741,0.0022,0.0007,0.0043,82,389,533849,37378,0.4802,0.0658,3.7,
+TueJun15,571698,37460,C,XGB,0.5011,0.9101,0.0022,0.0,0.0043,81,8,534230,37379,0.7768,0.161,2.9,"[('appName', 0.543), ('destinationTCPFlagsDescription', 0.131), ('protocolName', 0.1), ('sourceTCPFlagsDescription', 0.071), ('sourcePort', 0.038)]"
+TueJun15,571698,37460,D,DT,0.5005,0.1239,0.0022,0.0011,0.0043,81,573,533665,37379,0.4795,0.0656,3.3,
+TueJun15,571698,37460,D,XGB,0.5011,1.0,0.0022,0.0,0.0043,81,0,534238,37379,0.3854,0.0549,2.6,"[('appName', 0.623), ('destinationTCPFlagsDescription', 0.108), ('protocolName', 0.076), ('sourceTCPFlagsDescription', 0.068), ('sourcePort', 0.035)]"
+TueJun15,571698,37460,E,DT,0.5008,0.2104,0.0023,0.0006,0.0045,85,319,533919,37375,0.2242,0.081,2.7,
+TueJun15,571698,37460,E,XGB,0.5009,0.111,0.0039,0.0022,0.0076,147,1177,533061,37313,0.3933,0.0535,2.6,"[('appName', 0.599), ('protocolName', 0.115), ('destinationTCPFlagsDescription', 0.088), ('sourceTCPFlagsDescription', 0.085), ('sourcePort', 0.037)]"
+TueJun15,571698,37460,F,DT,0.4958,0.0142,0.0022,0.0107,0.0038,82,5702,528536,37378,0.7884,0.1646,1.7,
+TueJun15,571698,37460,F,XGB,0.4881,0.0101,0.0041,0.0279,0.0058,152,14887,519351,37308,0.3837,0.0645,2.5,"[('appName', 0.357), ('protocolName', 0.313), ('destinationTCPFlagsDescription', 0.119), ('sourceTCPFlagsDescription', 0.108), ('totalDestinationBytes', 0.039)]"
+ThuJun17,397595,5219,A,DT,0.9744,0.9902,0.9488,0.0001,0.9691,4952,49,392327,267,0.9535,0.941,5.1,
+ThuJun17,397595,5219,A,XGB,0.9946,0.9983,0.9893,0.0,0.9937,5163,9,392367,56,1.0,0.9993,3.1,"[('direction', 0.828), ('sourceTCPFlagsDescription', 0.068), ('protocolName', 0.034), ('destinationTCPFlagsDescription', 0.021), ('stopDateTime', 0.013)]"
+ThuJun17,397595,5219,B,DT,0.9743,0.992,0.9486,0.0001,0.9698,4951,40,392336,268,0.9524,0.9438,4.3,
+ThuJun17,397595,5219,B,XGB,0.9956,0.9979,0.9912,0.0,0.9945,5173,11,392365,46,1.0,0.9992,2.8,"[('direction', 0.8), ('sourceTCPFlagsDescription', 0.095), ('protocolName', 0.036), ('destinationTCPFlagsDescription', 0.024), ('stopDateTime', 0.013)]"
+ThuJun17,397595,5219,C,DT,0.5245,0.7581,0.0492,0.0002,0.0925,257,82,392294,4962,0.0706,0.0572,5.0,
+ThuJun17,397595,5219,C,XGB,0.953,0.9994,0.9059,0.0,0.9504,4728,3,392373,491,0.9999,0.995,3.0,"[('destination', 0.641), ('sourceTCPFlagsDescription', 0.162), ('protocolName', 0.064), ('destinationTCPFlagsDescription', 0.029), ('stopDateTime', 0.021)]"
+ThuJun17,397595,5219,D,DT,0.5232,0.7319,0.0466,0.0002,0.0876,243,89,392287,4976,0.1071,0.0559,4.2,
+ThuJun17,397595,5219,D,XGB,0.9708,0.9996,0.9416,0.0,0.9697,4914,2,392374,305,0.9999,0.9977,2.8,"[('destinationTCPFlagsDescription', 0.565), ('totalSourceBytes', 0.175), ('appName', 0.094), ('stopDateTime', 0.041), ('destinationPort', 0.033)]"
+ThuJun17,397595,5219,E,DT,0.6116,0.8619,0.2236,0.0005,0.3551,1167,187,392189,4052,0.2727,0.2299,2.9,
+ThuJun17,397595,5219,E,XGB,0.9387,0.7764,0.8808,0.0034,0.8253,4597,1324,391052,622,0.989,0.6745,2.8,"[('destinationTCPFlagsDescription', 0.494), ('totalSourceBytes', 0.2), ('appName', 0.134), ('destinationPort', 0.052), ('sourceTCPFlagsDescription', 0.038)]"
+ThuJun17,397595,5219,F,DT,0.9508,0.9772,0.9019,0.0003,0.938,4707,110,392266,512,0.9086,0.8978,2.0,
+ThuJun17,397595,5219,F,XGB,0.9389,0.9069,0.8789,0.0012,0.8927,4587,471,391905,632,0.9838,0.8809,2.7,"[('destinationTCPFlagsDescription', 0.568), ('totalSourceBytes', 0.189), ('protocolName', 0.063), ('appName', 0.059), ('sourceTCPFlagsDescription', 0.057)]"

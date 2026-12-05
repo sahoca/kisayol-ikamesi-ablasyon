@@ -1,0 +1,6 @@
+start 2026-12-05 08:36:33 sample=1.0 fast=False
+{"n_normal_to_targets": 40356, "n_normal_to_targets_from_attackers": 40349, "n_normal_from_attackers": 40413, "n_normal_from_attackers_to_targets": 40349}
+{"group": "attack", "n": 321283, "tcprtt_gt_0p01": 0.1806, "sttl_mode": 254, "dttl_mode": 0, "tcprtt_median": 0.0}
+{"group": "normal_attacker_to_target", "n": 40349, "tcprtt_gt_0p01": 0.7447, "sttl_mode": 254, "dttl_mode": 252, "tcprtt_median": 0.1366}
+{"group": "normal_other", "n": 2178408, "tcprtt_gt_0p01": 0.001, "sttl_mode": 31, "dttl_mode": 29, "tcprtt_median": 0.00063}
+done

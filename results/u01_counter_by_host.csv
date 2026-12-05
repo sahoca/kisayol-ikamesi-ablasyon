@@ -1,0 +1,8 @@
+feature,mean_attacker_hosts,mean_other_hosts
+ct_srv_src,15.633,7.024
+ct_srv_dst,15.442,7.017
+ct_dst_ltm,10.321,5.523
+ct_src_ltm,10.803,5.532
+ct_src_dport_ltm,9.995,4.747
+ct_dst_sport_ltm,7.665,4.118
+ct_dst_src_ltm,15.235,6.133

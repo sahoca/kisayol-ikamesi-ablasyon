@@ -1,0 +1,10 @@
+feature,bal_acc
+Source IP,0.998
+Destination IP,0.9929
+Init_Win_bytes_forward,0.8
+Init_Win_bytes_backward,0.8539
+Timestamp,0.9505
+Source Port,0.5855
+Destination Port,0.9033
+Flow Duration,0.6981
+Total Length of Fwd Packets,0.7781

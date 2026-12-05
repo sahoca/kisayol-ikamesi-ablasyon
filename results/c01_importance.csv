@@ -1,0 +1,19 @@
+cond,group,d_bal_acc,d_roc_auc,note
+A,IP,0.466,0.228,
+A,FP,0.0036,0.0,
+A,TIME,0.0024,0.0,
+A,PORT,0.0914,0.0045,
+A,top10_gain,,,"[('Source IP', 0.929), ('Source Port', 0.061), ('Bwd Packet Length Mean', 0.002), ('Destination Port', 0.002), ('Destination IP', 0.001), ('Bwd Packet Length Max', 0.001), ('Down/Up Ratio', 0.001), ('Flow IAT Min', 0.0), ('Timestamp', 0.0), ('Fwd PSH Flags', 0.0)]"
+B,FP,0.0308,0.0007,
+B,TIME,0.2053,0.0171,
+B,PORT,0.1335,0.0115,
+B,top10_gain,,,"[('Bwd Packet Length Min', 0.45), ('Packet Length Variance', 0.099), ('Average Packet Size', 0.095), ('Bwd Packet Length Std', 0.048), ('Bwd Header Length', 0.045), ('Timestamp', 0.035), ('Total Backward Packets', 0.034), ('Total Fwd Packets', 0.033), ('Source Port', 0.032), ('Fwd Header Length', 0.026)]"
+C,IP,0.4643,0.2181,
+C,TIME,0.0051,0.0,
+C,PORT,0.0845,0.0038,
+C,top10_gain,,,"[('Source IP', 0.93), ('Source Port', 0.06), ('Destination Port', 0.002), ('Bwd Packet Length Mean', 0.002), ('Destination IP', 0.001), ('Bwd Packet Length Max', 0.001), ('Down/Up Ratio', 0.0), ('Flow IAT Min', 0.0), ('Timestamp', 0.0), ('Bwd Packet Length Std', 0.0)]"
+D,TIME,0.2915,0.023,
+D,PORT,0.1642,0.015,
+D,top10_gain,,,"[('Bwd Packet Length Min', 0.359), ('Packet Length Variance', 0.099), ('Average Packet Size', 0.081), ('Total Backward Packets', 0.078), ('Timestamp', 0.05), ('Bwd Packet Length Std', 0.046), ('Total Fwd Packets', 0.04), ('Source Port', 0.035), ('Bwd Header Length', 0.031), ('Fwd Header Length', 0.029)]"
+F,PORT,0.1789,0.0565,
+F,top10_gain,,,"[('Bwd Packet Length Min', 0.277), ('Packet Length Variance', 0.149), ('Average Packet Size', 0.114), ('Bwd Packet Length Std', 0.106), ('Total Length of Fwd Packets', 0.06), ('Bwd Header Length', 0.055), ('Source Port', 0.022), ('Max Packet Length', 0.02), ('Total Backward Packets', 0.02), ('Fwd Header Length', 0.016)]"

@@ -1,0 +1,211 @@
+held_out_day,cond,model,label,n_test,n_train,recall
+Tuesday,A,DT,FTP-Patator,7938,0,0.0001
+Tuesday,A,DT,SSH-Patator,5897,0,0.0
+Tuesday,A,RF,FTP-Patator,7938,0,0.4992
+Tuesday,A,RF,SSH-Patator,5897,0,0.5354
+Tuesday,A,XGB,FTP-Patator,7938,0,0.4995
+Tuesday,A,XGB,SSH-Patator,5897,0,1.0
+Tuesday,B,DT,FTP-Patator,7938,0,0.0001
+Tuesday,B,DT,SSH-Patator,5897,0,0.0002
+Tuesday,B,RF,FTP-Patator,7938,0,0.0001
+Tuesday,B,RF,SSH-Patator,5897,0,0.0
+Tuesday,B,XGB,FTP-Patator,7938,0,0.0
+Tuesday,B,XGB,SSH-Patator,5897,0,0.0
+Tuesday,C,DT,FTP-Patator,7938,0,0.0019
+Tuesday,C,DT,SSH-Patator,5897,0,0.4943
+Tuesday,C,RF,FTP-Patator,7938,0,0.2143
+Tuesday,C,RF,SSH-Patator,5897,0,0.4986
+Tuesday,C,XGB,FTP-Patator,7938,0,1.0
+Tuesday,C,XGB,SSH-Patator,5897,0,1.0
+Tuesday,D,DT,FTP-Patator,7938,0,0.0
+Tuesday,D,DT,SSH-Patator,5897,0,0.0002
+Tuesday,D,RF,FTP-Patator,7938,0,0.0
+Tuesday,D,RF,SSH-Patator,5897,0,0.0
+Tuesday,D,XGB,FTP-Patator,7938,0,0.0
+Tuesday,D,XGB,SSH-Patator,5897,0,0.0
+Tuesday,F,DT,FTP-Patator,7938,0,0.0001
+Tuesday,F,DT,SSH-Patator,5897,0,0.0003
+Tuesday,F,RF,FTP-Patator,7938,0,0.0001
+Tuesday,F,RF,SSH-Patator,5897,0,0.0017
+Tuesday,F,XGB,FTP-Patator,7938,0,0.0001
+Tuesday,F,XGB,SSH-Patator,5897,0,0.0029
+Wednesday,A,DT,DoS Hulk,231073,0,0.0011
+Wednesday,A,DT,DoS GoldenEye,10293,0,0.2481
+Wednesday,A,DT,DoS slowloris,5796,0,0.0022
+Wednesday,A,DT,DoS Slowhttptest,5499,0,0.0676
+Wednesday,A,DT,Heartbleed,11,0,0.0
+Wednesday,A,RF,DoS Hulk,231073,0,0.2871
+Wednesday,A,RF,DoS GoldenEye,10293,0,0.0977
+Wednesday,A,RF,DoS slowloris,5796,0,0.0937
+Wednesday,A,RF,DoS Slowhttptest,5499,0,0.0144
+Wednesday,A,RF,Heartbleed,11,0,0.0
+Wednesday,A,XGB,DoS Hulk,231073,0,0.4343
+Wednesday,A,XGB,DoS GoldenEye,10293,0,0.0528
+Wednesday,A,XGB,DoS slowloris,5796,0,0.3414
+Wednesday,A,XGB,DoS Slowhttptest,5499,0,0.0367
+Wednesday,A,XGB,Heartbleed,11,0,0.0
+Wednesday,B,DT,DoS Hulk,231073,0,0.0002
+Wednesday,B,DT,DoS GoldenEye,10293,0,0.0
+Wednesday,B,DT,DoS slowloris,5796,0,0.0002
+Wednesday,B,DT,DoS Slowhttptest,5499,0,0.0
+Wednesday,B,DT,Heartbleed,11,0,0.0
+Wednesday,B,RF,DoS Hulk,231073,0,0.0015
+Wednesday,B,RF,DoS GoldenEye,10293,0,0.0
+Wednesday,B,RF,DoS slowloris,5796,0,0.0002
+Wednesday,B,RF,DoS Slowhttptest,5499,0,0.0002
+Wednesday,B,RF,Heartbleed,11,0,0.0
+Wednesday,B,XGB,DoS Hulk,231073,0,0.0006
+Wednesday,B,XGB,DoS GoldenEye,10293,0,0.0
+Wednesday,B,XGB,DoS slowloris,5796,0,0.0007
+Wednesday,B,XGB,DoS Slowhttptest,5499,0,0.0004
+Wednesday,B,XGB,Heartbleed,11,0,0.0
+Wednesday,C,DT,DoS Hulk,231073,0,0.7943
+Wednesday,C,DT,DoS GoldenEye,10293,0,0.7407
+Wednesday,C,DT,DoS slowloris,5796,0,0.657
+Wednesday,C,DT,DoS Slowhttptest,5499,0,0.4077
+Wednesday,C,DT,Heartbleed,11,0,0.0
+Wednesday,C,RF,DoS Hulk,231073,0,0.28
+Wednesday,C,RF,DoS GoldenEye,10293,0,0.0476
+Wednesday,C,RF,DoS slowloris,5796,0,0.0916
+Wednesday,C,RF,DoS Slowhttptest,5499,0,0.0167
+Wednesday,C,RF,Heartbleed,11,0,0.0
+Wednesday,C,XGB,DoS Hulk,231073,0,0.6083
+Wednesday,C,XGB,DoS GoldenEye,10293,0,0.3509
+Wednesday,C,XGB,DoS slowloris,5796,0,0.4217
+Wednesday,C,XGB,DoS Slowhttptest,5499,0,0.2901
+Wednesday,C,XGB,Heartbleed,11,0,0.0
+Wednesday,D,DT,DoS Hulk,231073,0,0.0276
+Wednesday,D,DT,DoS GoldenEye,10293,0,0.0
+Wednesday,D,DT,DoS slowloris,5796,0,0.0
+Wednesday,D,DT,DoS Slowhttptest,5499,0,0.0
+Wednesday,D,DT,Heartbleed,11,0,0.0
+Wednesday,D,RF,DoS Hulk,231073,0,0.0021
+Wednesday,D,RF,DoS GoldenEye,10293,0,0.0
+Wednesday,D,RF,DoS slowloris,5796,0,0.0002
+Wednesday,D,RF,DoS Slowhttptest,5499,0,0.0004
+Wednesday,D,RF,Heartbleed,11,0,0.0
+Wednesday,D,XGB,DoS Hulk,231073,0,0.0003
+Wednesday,D,XGB,DoS GoldenEye,10293,0,0.0
+Wednesday,D,XGB,DoS slowloris,5796,0,0.0007
+Wednesday,D,XGB,DoS Slowhttptest,5499,0,0.0005
+Wednesday,D,XGB,Heartbleed,11,0,0.0
+Wednesday,F,DT,DoS Hulk,231073,0,0.0406
+Wednesday,F,DT,DoS GoldenEye,10293,0,0.0004
+Wednesday,F,DT,DoS slowloris,5796,0,0.0021
+Wednesday,F,DT,DoS Slowhttptest,5499,0,0.0011
+Wednesday,F,DT,Heartbleed,11,0,0.0
+Wednesday,F,RF,DoS Hulk,231073,0,0.0063
+Wednesday,F,RF,DoS GoldenEye,10293,0,0.0002
+Wednesday,F,RF,DoS slowloris,5796,0,0.0007
+Wednesday,F,RF,DoS Slowhttptest,5499,0,0.0085
+Wednesday,F,RF,Heartbleed,11,0,0.0
+Wednesday,F,XGB,DoS Hulk,231073,0,0.2122
+Wednesday,F,XGB,DoS GoldenEye,10293,0,0.0212
+Wednesday,F,XGB,DoS slowloris,5796,0,0.0017
+Wednesday,F,XGB,DoS Slowhttptest,5499,0,0.0015
+Wednesday,F,XGB,Heartbleed,11,0,0.0
+Thursday,A,DT,Web Attack  Brute Force,1507,0,1.0
+Thursday,A,DT,Web Attack  XSS,652,0,1.0
+Thursday,A,DT,Infiltration,36,0,0.0
+Thursday,A,DT,Web Attack  Sql Injection,21,0,1.0
+Thursday,A,RF,Web Attack  Brute Force,1507,0,1.0
+Thursday,A,RF,Web Attack  XSS,652,0,1.0
+Thursday,A,RF,Infiltration,36,0,0.0
+Thursday,A,RF,Web Attack  Sql Injection,21,0,1.0
+Thursday,A,XGB,Web Attack  Brute Force,1507,0,1.0
+Thursday,A,XGB,Web Attack  XSS,652,0,1.0
+Thursday,A,XGB,Infiltration,36,0,0.0
+Thursday,A,XGB,Web Attack  Sql Injection,21,0,1.0
+Thursday,B,DT,Web Attack  Brute Force,1507,0,0.0013
+Thursday,B,DT,Web Attack  XSS,652,0,0.0291
+Thursday,B,DT,Infiltration,36,0,0.0
+Thursday,B,DT,Web Attack  Sql Injection,21,0,0.1429
+Thursday,B,RF,Web Attack  Brute Force,1507,0,0.0007
+Thursday,B,RF,Web Attack  XSS,652,0,0.0
+Thursday,B,RF,Infiltration,36,0,0.0
+Thursday,B,RF,Web Attack  Sql Injection,21,0,0.0476
+Thursday,B,XGB,Web Attack  Brute Force,1507,0,0.8328
+Thursday,B,XGB,Web Attack  XSS,652,0,0.9034
+Thursday,B,XGB,Infiltration,36,0,0.0
+Thursday,B,XGB,Web Attack  Sql Injection,21,0,0.5238
+Thursday,C,DT,Web Attack  Brute Force,1507,0,1.0
+Thursday,C,DT,Web Attack  XSS,652,0,1.0
+Thursday,C,DT,Infiltration,36,0,0.0
+Thursday,C,DT,Web Attack  Sql Injection,21,0,1.0
+Thursday,C,RF,Web Attack  Brute Force,1507,0,1.0
+Thursday,C,RF,Web Attack  XSS,652,0,1.0
+Thursday,C,RF,Infiltration,36,0,0.0
+Thursday,C,RF,Web Attack  Sql Injection,21,0,1.0
+Thursday,C,XGB,Web Attack  Brute Force,1507,0,1.0
+Thursday,C,XGB,Web Attack  XSS,652,0,1.0
+Thursday,C,XGB,Infiltration,36,0,0.0
+Thursday,C,XGB,Web Attack  Sql Injection,21,0,1.0
+Thursday,D,DT,Web Attack  Brute Force,1507,0,0.002
+Thursday,D,DT,Web Attack  XSS,652,0,0.0061
+Thursday,D,DT,Infiltration,36,0,0.0
+Thursday,D,DT,Web Attack  Sql Injection,21,0,0.1429
+Thursday,D,RF,Web Attack  Brute Force,1507,0,0.0
+Thursday,D,RF,Web Attack  XSS,652,0,0.0015
+Thursday,D,RF,Infiltration,36,0,0.0
+Thursday,D,RF,Web Attack  Sql Injection,21,0,0.0
+Thursday,D,XGB,Web Attack  Brute Force,1507,0,0.716
+Thursday,D,XGB,Web Attack  XSS,652,0,0.8006
+Thursday,D,XGB,Infiltration,36,0,0.0
+Thursday,D,XGB,Web Attack  Sql Injection,21,0,0.2857
+Thursday,F,DT,Web Attack  Brute Force,1507,0,0.0949
+Thursday,F,DT,Web Attack  XSS,652,0,0.0368
+Thursday,F,DT,Infiltration,36,0,0.0
+Thursday,F,DT,Web Attack  Sql Injection,21,0,0.4286
+Thursday,F,RF,Web Attack  Brute Force,1507,0,0.0219
+Thursday,F,RF,Web Attack  XSS,652,0,0.0092
+Thursday,F,RF,Infiltration,36,0,0.0
+Thursday,F,RF,Web Attack  Sql Injection,21,0,0.0476
+Thursday,F,XGB,Web Attack  Brute Force,1507,0,0.708
+Thursday,F,XGB,Web Attack  XSS,652,0,0.7653
+Thursday,F,XGB,Infiltration,36,0,0.0
+Thursday,F,XGB,Web Attack  Sql Injection,21,0,0.5238
+Friday,A,DT,PortScan,158930,0,0.0
+Friday,A,DT,DDoS,128027,0,0.0
+Friday,A,DT,Bot,1966,0,0.0
+Friday,A,RF,PortScan,158930,0,0.004
+Friday,A,RF,DDoS,128027,0,0.6362
+Friday,A,RF,Bot,1966,0,0.0
+Friday,A,XGB,PortScan,158930,0,0.0165
+Friday,A,XGB,DDoS,128027,0,0.1843
+Friday,A,XGB,Bot,1966,0,0.0
+Friday,B,DT,PortScan,158930,0,0.0002
+Friday,B,DT,DDoS,128027,0,0.0
+Friday,B,DT,Bot,1966,0,0.0
+Friday,B,RF,PortScan,158930,0,0.001
+Friday,B,RF,DDoS,128027,0,0.6313
+Friday,B,RF,Bot,1966,0,0.0
+Friday,B,XGB,PortScan,158930,0,0.0003
+Friday,B,XGB,DDoS,128027,0,0.0
+Friday,B,XGB,Bot,1966,0,0.0
+Friday,C,DT,PortScan,158930,0,0.0
+Friday,C,DT,DDoS,128027,0,0.0
+Friday,C,DT,Bot,1966,0,0.0
+Friday,C,RF,PortScan,158930,0,0.004
+Friday,C,RF,DDoS,128027,0,0.6355
+Friday,C,RF,Bot,1966,0,0.0
+Friday,C,XGB,PortScan,158930,0,0.0033
+Friday,C,XGB,DDoS,128027,0,0.0
+Friday,C,XGB,Bot,1966,0,0.0
+Friday,D,DT,PortScan,158930,0,0.0008
+Friday,D,DT,DDoS,128027,0,0.0
+Friday,D,DT,Bot,1966,0,0.0
+Friday,D,RF,PortScan,158930,0,0.0011
+Friday,D,RF,DDoS,128027,0,0.6312
+Friday,D,RF,Bot,1966,0,0.0
+Friday,D,XGB,PortScan,158930,0,0.0004
+Friday,D,XGB,DDoS,128027,0,0.0
+Friday,D,XGB,Bot,1966,0,0.0
+Friday,F,DT,PortScan,158930,0,0.0019
+Friday,F,DT,DDoS,128027,0,0.4612
+Friday,F,DT,Bot,1966,0,0.0
+Friday,F,RF,PortScan,158930,0,0.0022
+Friday,F,RF,DDoS,128027,0,0.6307
+Friday,F,RF,Bot,1966,0,0.0
+Friday,F,XGB,PortScan,158930,0,0.0029
+Friday,F,XGB,DDoS,128027,0,0.597
+Friday,F,XGB,Bot,1966,0,0.0

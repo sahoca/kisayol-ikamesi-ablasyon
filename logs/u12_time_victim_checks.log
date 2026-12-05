@@ -1,0 +1,91 @@
+start 2026-12-05 08:34:27 sample=1.0 fast=False
+{"part": "session_profile", "session": "jan", "n": 1087203, "n_attack": 22215, "attack_share": 0.0204, "stime_min": 1421927377, "stime_max": 1421972724, "attack_from_175.45.176.1": 13251, "attack_from_175.45.176.0": 3293, "attack_from_175.45.176.3": 3057, "attack_from_175.45.176.2": 2614, "cat_Generic": 7522, "cat_Exploits": 5409, "cat_Fuzzers": 5051, "cat_Reconnaissance": 1759, "cat_DoS": 1167, "cat_Backdoor": 534, "cat_Analysis": 526, "cat_Shellcode": 223, "cat_Worms": 24}
+{"part": "session_profile", "session": "feb", "n": 1452844, "n_attack": 299068, "attack_share": 0.2059, "stime_min": 1424219008, "stime_max": 1424262068, "attack_from_175.45.176.1": 104657, "attack_from_175.45.176.3": 103361, "attack_from_175.45.176.0": 70986, "attack_from_175.45.176.2": 20064, "cat_Generic": 207959, "cat_Exploits": 39116, "cat_Fuzzers": 19195, "cat_DoS": 15186, "cat_Reconnaissance": 12228, "cat_Analysis": 2151, "cat_Backdoor": 1795, "cat_Shellcode": 1288, "cat_Worms": 150}
+{"part": "session_out_time", "train": "jan", "test": "feb", "feature_set": "Stime_only", "model": "DT", "bal_acc": 0.5, "precision": 0.0, "recall": 0.0, "fpr": 0.0, "f1": 0.0, "tp": 0, "fp": 0, "tn": 1153776, "fn": 299068, "roc_auc": 0.5, "pr_auc": 0.2059, "fit_s": 0.5}
+{"part": "session_out_time", "train": "jan", "test": "feb", "feature_set": "Stime_only", "model": "XGB", "bal_acc": 0.5, "precision": 0.0, "recall": 0.0, "fpr": 0.0, "f1": 0.0, "tp": 0, "fp": 0, "tn": 1153776, "fn": 299068, "roc_auc": 0.5, "pr_auc": 0.2059, "fit_s": 1.2}
+{"part": "session_out_time", "train": "jan", "test": "feb", "feature_set": "Stime_Ltime", "model": "DT", "bal_acc": 0.5, "precision": 0.0, "recall": 0.0, "fpr": 0.0, "f1": 0.0, "tp": 0, "fp": 0, "tn": 1153776, "fn": 299068, "roc_auc": 0.5, "pr_auc": 0.2059, "fit_s": 0.6}
+{"part": "session_out_time", "train": "jan", "test": "feb", "feature_set": "Stime_Ltime", "model": "XGB", "bal_acc": 0.5, "precision": 0.0, "recall": 0.0, "fpr": 0.0, "f1": 0.0, "tp": 0, "fp": 0, "tn": 1153776, "fn": 299068, "roc_auc": 0.5, "pr_auc": 0.2059, "fit_s": 1.3}
+{"part": "session_out_time", "train": "jan", "test": "feb", "feature_set": "D_minus_Stime_Ltime", "model": "DT", "bal_acc": 0.8285, "precision": 0.9302, "recall": 0.67, "fpr": 0.013, "f1": 0.7789, "tp": 200365, "fp": 15028, "tn": 1138748, "fn": 98703, "roc_auc": 0.7212, "pr_auc": 0.7359, "fit_s": 9.9}
+{"part": "session_out_time", "train": "jan", "test": "feb", "feature_set": "D_minus_Stime_Ltime", "model": "XGB", "bal_acc": 0.9872, "precision": 0.9159, "recall": 0.9983, "fpr": 0.0238, "f1": 0.9553, "tp": 298548, "fp": 27420, "tn": 1126356, "fn": 520, "roc_auc": 0.9946, "pr_auc": 0.9751, "fit_s": 3.9}
+{"part": "within_session_random", "train": "jan", "test": "jan", "feature_set": "Stime_only", "model": "DT", "bal_acc": 0.5, "precision": 0.0, "recall": 0.0, "fpr": 0.0, "f1": 0.0, "tp": 0, "fp": 0, "tn": 319496, "fn": 6665, "roc_auc": 0.9503, "pr_auc": 0.249, "fit_s": 0.3}
+{"part": "within_session_random", "train": "jan", "test": "jan", "feature_set": "Stime_only", "model": "XGB", "bal_acc": 0.9224, "precision": 0.1189, "recall": 0.9992, "fpr": 0.1545, "f1": 0.2125, "tp": 6660, "fp": 49348, "tn": 270148, "fn": 5, "roc_auc": 0.9501, "pr_auc": 0.2484, "fit_s": 0.8}
+{"part": "session_out_time", "train": "feb", "test": "jan", "feature_set": "Stime_only", "model": "DT", "bal_acc": 0.5, "precision": 0.0, "recall": 0.0, "fpr": 0.0, "f1": 0.0, "tp": 0, "fp": 0, "tn": 1064988, "fn": 22215, "roc_auc": 0.5, "pr_auc": 0.0204, "fit_s": 0.9}
+{"part": "session_out_time", "train": "feb", "test": "jan", "feature_set": "Stime_only", "model": "XGB", "bal_acc": 0.5, "precision": 0.0, "recall": 0.0, "fpr": 0.0, "f1": 0.0, "tp": 0, "fp": 0, "tn": 1064988, "fn": 22215, "roc_auc": 0.5, "pr_auc": 0.0204, "fit_s": 1.5}
+{"part": "session_out_time", "train": "feb", "test": "jan", "feature_set": "Stime_Ltime", "model": "DT", "bal_acc": 0.5, "precision": 0.0, "recall": 0.0, "fpr": 0.0, "f1": 0.0, "tp": 0, "fp": 0, "tn": 1064988, "fn": 22215, "roc_auc": 0.5, "pr_auc": 0.0204, "fit_s": 1.2}
+{"part": "session_out_time", "train": "feb", "test": "jan", "feature_set": "Stime_Ltime", "model": "XGB", "bal_acc": 0.5, "precision": 0.0, "recall": 0.0, "fpr": 0.0, "f1": 0.0, "tp": 0, "fp": 0, "tn": 1064988, "fn": 22215, "roc_auc": 0.5, "pr_auc": 0.0204, "fit_s": 1.6}
+{"part": "session_out_time", "train": "feb", "test": "jan", "feature_set": "D_minus_Stime_Ltime", "model": "DT", "bal_acc": 0.9411, "precision": 0.8922, "recall": 0.8844, "fpr": 0.0022, "f1": 0.8883, "tp": 19648, "fp": 2375, "tn": 1062613, "fn": 2567, "roc_auc": 0.9924, "pr_auc": 0.9366, "fit_s": 10.2}
+{"part": "session_out_time", "train": "feb", "test": "jan", "feature_set": "D_minus_Stime_Ltime", "model": "XGB", "bal_acc": 0.992, "precision": 0.8191, "recall": 0.9885, "fpr": 0.0046, "f1": 0.8959, "tp": 21960, "fp": 4850, "tn": 1060138, "fn": 255, "roc_auc": 0.9995, "pr_auc": 0.9776, "fit_s": 4.6}
+{"part": "within_session_random", "train": "feb", "test": "feb", "feature_set": "Stime_only", "model": "DT", "bal_acc": 0.5348, "precision": 0.5449, "recall": 0.0889, "fpr": 0.0193, "f1": 0.1529, "tp": 7978, "fp": 6664, "tn": 339469, "fn": 81743, "roc_auc": 0.7075, "pr_auc": 0.369, "fit_s": 0.5}
+{"part": "within_session_random", "train": "feb", "test": "feb", "feature_set": "Stime_only", "model": "XGB", "bal_acc": 0.6561, "precision": 0.3051, "recall": 0.7623, "fpr": 0.45, "f1": 0.4358, "tp": 68397, "fp": 155777, "tn": 190356, "fn": 21324, "roc_auc": 0.7108, "pr_auc": 0.3726, "fit_s": 1.4}
+{"part": "stratum", "key": "service", "value": "-", "attack": 23997, "normal_other": 339316, "normal_victim_fp": 7605, "normal_victim_tn": 3150}
+{"part": "stratum", "key": "service", "value": "dns", "attack": 63019, "normal_other": 171118, "normal_victim_fp": 1, "normal_victim_tn": 0}
+{"part": "stratum", "key": "service", "value": "http", "attack": 5785, "normal_other": 55296, "normal_victim_fp": 890, "normal_victim_tn": 173}
+{"part": "stratum", "key": "service", "value": "ftp-data", "attack": 556, "normal_other": 37279, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "service", "value": "smtp", "attack": 1524, "normal_other": 22955, "normal_victim_fp": 6, "normal_victim_tn": 0}
+{"part": "stratum", "key": "service", "value": "ftp", "attack": 906, "normal_other": 13524, "normal_victim_fp": 259, "normal_victim_tn": 2}
+{"part": "stratum", "key": "service", "value": "ssh", "attack": 6, "normal_other": 14027, "normal_victim_fp": 0, "normal_victim_tn": 23}
+{"part": "stratum", "key": "service", "value": "pop3", "attack": 438, "normal_other": 0, "normal_victim_fp": 1, "normal_victim_tn": 0}
+{"part": "stratum", "key": "service", "value": "dhcp", "attack": 64, "normal_other": 0, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "service", "value": "ssl", "attack": 42, "normal_other": 0, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "service", "value": "snmp", "attack": 32, "normal_other": 0, "normal_victim_fp": 1, "normal_victim_tn": 0}
+{"part": "stratum", "key": "service", "value": "radius", "attack": 12, "normal_other": 2, "normal_victim_fp": 1, "normal_victim_tn": 0}
+{"part": "fpr_by_stratum", "key": "service", "value": "-", "n_victim_normal": 10755, "fpr_victim": 0.7071, "n_other_normal": 339316, "fpr_other": 0.0002}
+{"part": "fpr_by_stratum", "key": "service", "value": "http", "n_victim_normal": 1063, "fpr_victim": 0.8373, "n_other_normal": 55296, "fpr_other": 0.0}
+{"part": "fpr_by_stratum", "key": "service", "value": "ftp", "n_victim_normal": 261, "fpr_victim": 0.9923, "n_other_normal": 13524, "fpr_other": 0.0002}
+{"part": "fpr_by_stratum", "key": "service", "value": "ssh", "n_victim_normal": 23, "fpr_victim": 0.0, "n_other_normal": 14027, "fpr_other": 0.0}
+{"part": "fpr_by_stratum", "key": "service", "value": "smtp", "n_victim_normal": 6, "fpr_victim": 1.0, "n_other_normal": 22955, "fpr_other": 0.0}
+{"part": "fpr_by_stratum", "key": "service", "value": "radius", "n_victim_normal": 1, "fpr_victim": 1.0, "n_other_normal": 2, "fpr_other": 1.0}
+{"part": "fpr_by_stratum", "key": "service", "value": "irc", "n_victim_normal": 1, "fpr_victim": 1.0, "n_other_normal": 0, "fpr_other": null}
+{"part": "fpr_by_stratum", "key": "service", "value": "pop3", "n_victim_normal": 1, "fpr_victim": 1.0, "n_other_normal": 0, "fpr_other": null}
+{"part": "stratum", "key": "proto", "value": "tcp", "attack": 17550, "normal_other": 421580, "normal_victim_fp": 6641, "normal_victim_tn": 3300}
+{"part": "stratum", "key": "proto", "value": "udp", "attack": 66948, "normal_other": 227499, "normal_victim_fp": 2124, "normal_victim_tn": 7}
+{"part": "stratum", "key": "proto", "value": "unas", "attack": 4796, "normal_other": 0, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "proto", "value": "arp", "attack": 0, "normal_other": 2995, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "proto", "value": "ospf", "attack": 1034, "normal_other": 1315, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "proto", "value": "sctp", "attack": 459, "normal_other": 0, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "proto", "value": "icmp", "attack": 0, "normal_other": 109, "normal_victim_fp": 0, "normal_victim_tn": 40}
+{"part": "stratum", "key": "proto", "value": "any", "attack": 128, "normal_other": 0, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "proto", "value": "gre", "attack": 110, "normal_other": 0, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "proto", "value": "sun-nd", "attack": 89, "normal_other": 0, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "proto", "value": "rsvp", "attack": 85, "normal_other": 0, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "proto", "value": "pim", "attack": 85, "normal_other": 0, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "fpr_by_stratum", "key": "proto", "value": "tcp", "n_victim_normal": 9941, "fpr_victim": 0.668, "n_other_normal": 421580, "fpr_other": 0.0001}
+{"part": "fpr_by_stratum", "key": "proto", "value": "udp", "n_victim_normal": 2131, "fpr_victim": 0.9967, "n_other_normal": 227499, "fpr_other": 0.0002}
+{"part": "fpr_by_stratum", "key": "proto", "value": "icmp", "n_victim_normal": 40, "fpr_victim": 0.0, "n_other_normal": 109, "fpr_other": 0.0}
+{"part": "fpr_by_stratum", "key": "proto", "value": "esp", "n_victim_normal": 1, "fpr_victim": 0.0, "n_other_normal": 0, "fpr_other": null}
+{"part": "stratum", "key": "state", "value": "FIN", "attack": 17483, "normal_other": 419225, "normal_victim_fp": 6636, "normal_victim_tn": 611}
+{"part": "stratum", "key": "state", "value": "CON", "attack": 449, "normal_other": 166133, "normal_victim_fp": 8, "normal_victim_tn": 1622}
+{"part": "stratum", "key": "state", "value": "INT", "attack": 78086, "normal_other": 66578, "normal_victim_fp": 2114, "normal_victim_tn": 5}
+{"part": "stratum", "key": "state", "value": "REQ", "attack": 363, "normal_other": 1413, "normal_victim_fp": 7, "normal_victim_tn": 915}
+{"part": "stratum", "key": "state", "value": "RST", "attack": 4, "normal_other": 3, "normal_victim_fp": 0, "normal_victim_tn": 150}
+{"part": "stratum", "key": "state", "value": "ECO", "attack": 0, "normal_other": 75, "normal_victim_fp": 0, "normal_victim_tn": 26}
+{"part": "stratum", "key": "state", "value": "CLO", "attack": 0, "normal_other": 47, "normal_victim_fp": 0, "normal_victim_tn": 1}
+{"part": "stratum", "key": "state", "value": "URH", "attack": 0, "normal_other": 25, "normal_victim_fp": 0, "normal_victim_tn": 0}
+{"part": "stratum", "key": "state", "value": "ACC", "attack": 0, "normal_other": 9, "normal_victim_fp": 0, "normal_victim_tn": 4}
+{"part": "stratum", "key": "state", "value": "PAR", "attack": 0, "normal_other": 6, "normal_victim_fp": 0, "normal_victim_tn": 3}
+{"part": "stratum", "key": "state", "value": "MAS", "attack": 0, "normal_other": 0, "normal_victim_fp": 0, "normal_victim_tn": 4}
+{"part": "stratum", "key": "state", "value": "URN", "attack": 0, "normal_other": 0, "normal_victim_fp": 0, "normal_victim_tn": 3}
+{"part": "fpr_by_stratum", "key": "state", "value": "FIN", "n_victim_normal": 7247, "fpr_victim": 0.9157, "n_other_normal": 419225, "fpr_other": 0.0001}
+{"part": "fpr_by_stratum", "key": "state", "value": "INT", "n_victim_normal": 2119, "fpr_victim": 0.9976, "n_other_normal": 66578, "fpr_other": 0.0008}
+{"part": "fpr_by_stratum", "key": "state", "value": "CON", "n_victim_normal": 1630, "fpr_victim": 0.0049, "n_other_normal": 166133, "fpr_other": 0.0}
+{"part": "fpr_by_stratum", "key": "state", "value": "REQ", "n_victim_normal": 922, "fpr_victim": 0.0076, "n_other_normal": 1413, "fpr_other": 0.0}
+{"part": "fpr_by_stratum", "key": "state", "value": "RST", "n_victim_normal": 150, "fpr_victim": 0.0, "n_other_normal": 3, "fpr_other": 0.3333}
+{"part": "fpr_by_stratum", "key": "state", "value": "ECO", "n_victim_normal": 26, "fpr_victim": 0.0, "n_other_normal": 75, "fpr_other": 0.0}
+{"part": "fpr_by_stratum", "key": "state", "value": "MAS", "n_victim_normal": 4, "fpr_victim": 0.0, "n_other_normal": 0, "fpr_other": null}
+{"part": "fpr_by_stratum", "key": "state", "value": "ACC", "n_victim_normal": 4, "fpr_victim": 0.0, "n_other_normal": 9, "fpr_other": 0.0}
+{"part": "feature_profile", "key": "Dload", "attack_median": 0.0, "attack_p90": 5277.842, "normal_victim_fp_median": 2898.3022, "normal_victim_fp_p90": 8010.1883, "normal_victim_tn_median": 593.5424, "normal_victim_tn_p90": 3263.5869, "normal_other_median": 661095.625, "normal_other_p90": 10893464.8}
+{"part": "feature_profile", "key": "Sload", "attack_median": 57000000.0, "attack_p90": 160000000.0, "normal_victim_fp_median": 10027.5644, "normal_victim_fp_p90": 386909088.0, "normal_victim_tn_median": 10520.7119, "normal_victim_tn_p90": 45000000.0, "normal_other_median": 561538.4375, "normal_other_p90": 18221978.0}
+{"part": "feature_profile", "key": "dmeansz", "attack_median": 0.0, "attack_p90": 57.0, "normal_victim_fp_median": 45.0, "normal_victim_fp_p90": 117.0, "normal_victim_tn_median": 43.0, "normal_victim_tn_p90": 44.0, "normal_other_median": 103.0, "normal_other_p90": 786.0}
+{"part": "feature_profile", "key": "smeansz", "attack_median": 57.0, "attack_p90": 100.0, "normal_victim_fp_median": 75.0, "normal_victim_fp_p90": 549.0, "normal_victim_tn_median": 45.0, "normal_victim_tn_p90": 166.0, "normal_other_median": 73.0, "normal_other_p90": 155.0}
+{"part": "feature_profile", "key": "dbytes", "attack_median": 0.0, "attack_p90": 680.0, "normal_victim_fp_median": 268.0, "normal_victim_fp_p90": 1095.2, "normal_victim_tn_median": 86.0, "normal_victim_tn_p90": 268.0, "normal_other_median": 2664.0, "normal_other_p90": 49642.0}
+{"part": "feature_profile", "key": "sbytes", "attack_median": 114.0, "attack_p90": 1066.0, "normal_victim_fp_median": 788.0, "normal_victim_fp_p90": 2516.0, "normal_victim_tn_median": 344.0, "normal_victim_tn_p90": 998.0, "normal_other_median": 1684.0, "normal_other_p90": 8928.0}
+{"part": "feature_profile", "key": "Dpkts", "attack_median": 0.0, "attack_p90": 8.0, "normal_victim_fp_median": 6.0, "normal_victim_fp_p90": 12.0, "normal_victim_tn_median": 2.0, "normal_victim_tn_p90": 6.0, "normal_other_median": 18.0, "normal_other_p90": 74.0}
+{"part": "feature_profile", "key": "Spkts", "attack_median": 2.0, "attack_p90": 10.0, "normal_victim_fp_median": 10.0, "normal_victim_fp_p90": 16.0, "normal_victim_tn_median": 6.0, "normal_victim_tn_p90": 10.0, "normal_other_median": 14.0, "normal_other_p90": 72.0}
+{"part": "feature_profile", "key": "dur", "attack_median": 0.0, "attack_p90": 0.9075, "normal_victim_fp_median": 0.6655, "normal_victim_fp_p90": 1.5347, "normal_victim_tn_median": 0.438, "normal_victim_tn_p90": 5.2424, "normal_other_median": 0.0196, "normal_other_p90": 1.0508}
+{"part": "feature_profile", "key": "ackdat", "attack_median": 0.0, "attack_p90": 0.0556, "normal_victim_fp_median": 0.0585, "normal_victim_fp_p90": 0.1075, "normal_victim_tn_median": 0.0687, "normal_victim_tn_p90": 0.3875, "normal_other_median": 0.0001, "normal_other_p90": 0.0002}
+{"part": "feature_profile", "key": "synack", "attack_median": 0.0, "attack_p90": 0.0582, "normal_victim_fp_median": 0.07, "normal_victim_fp_p90": 0.1227, "normal_victim_tn_median": 0.0927, "normal_victim_tn_p90": 0.3845, "normal_other_median": 0.0005, "normal_other_p90": 0.0006}
+{"part": "feature_profile", "key": "tcprtt", "attack_median": 0.0, "attack_p90": 0.1157, "normal_victim_fp_median": 0.1321, "normal_victim_fp_p90": 0.2204, "normal_victim_tn_median": 0.1783, "normal_victim_tn_p90": 0.7789, "normal_other_median": 0.0006, "normal_other_p90": 0.0008}
+{"part": "feature_profile", "key": "dsport", "attack_median": 53.0, "attack_p90": 111.0, "normal_victim_fp_median": 179.0, "normal_victim_fp_p90": 520.0, "normal_victim_tn_median": 4483.5, "normal_victim_tn_p90": 47657.4, "normal_other_median": 143.0, "normal_other_p90": 47793.4}
+{"part": "knn_overlap", "key": "normal_victim_fp", "n": 8765, "share_attack_neighbours": 0.9941}
+{"part": "knn_overlap", "key": "normal_victim_tn", "n": 3348, "share_attack_neighbours": 0.9467}
+done

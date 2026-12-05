@@ -1,0 +1,17 @@
+part,train,test,feature_set,model,bal_acc,precision,recall,fpr,f1,tp,fp,tn,fn,roc_auc,pr_auc,fit_s
+session_out_time,jan,feb,Stime_only,DT,0.5,0.0,0.0,0.0,0.0,0,0,1153776,299068,0.5,0.2059,0.5
+session_out_time,jan,feb,Stime_only,XGB,0.5,0.0,0.0,0.0,0.0,0,0,1153776,299068,0.5,0.2059,1.2
+session_out_time,jan,feb,Stime_Ltime,DT,0.5,0.0,0.0,0.0,0.0,0,0,1153776,299068,0.5,0.2059,0.6
+session_out_time,jan,feb,Stime_Ltime,XGB,0.5,0.0,0.0,0.0,0.0,0,0,1153776,299068,0.5,0.2059,1.3
+session_out_time,jan,feb,D_minus_Stime_Ltime,DT,0.8285,0.9302,0.67,0.013,0.7789,200365,15028,1138748,98703,0.7212,0.7359,9.9
+session_out_time,jan,feb,D_minus_Stime_Ltime,XGB,0.9872,0.9159,0.9983,0.0238,0.9553,298548,27420,1126356,520,0.9946,0.9751,3.9
+within_session_random,jan,jan,Stime_only,DT,0.5,0.0,0.0,0.0,0.0,0,0,319496,6665,0.9503,0.249,0.3
+within_session_random,jan,jan,Stime_only,XGB,0.9224,0.1189,0.9992,0.1545,0.2125,6660,49348,270148,5,0.9501,0.2484,0.8
+session_out_time,feb,jan,Stime_only,DT,0.5,0.0,0.0,0.0,0.0,0,0,1064988,22215,0.5,0.0204,0.9
+session_out_time,feb,jan,Stime_only,XGB,0.5,0.0,0.0,0.0,0.0,0,0,1064988,22215,0.5,0.0204,1.5
+session_out_time,feb,jan,Stime_Ltime,DT,0.5,0.0,0.0,0.0,0.0,0,0,1064988,22215,0.5,0.0204,1.2
+session_out_time,feb,jan,Stime_Ltime,XGB,0.5,0.0,0.0,0.0,0.0,0,0,1064988,22215,0.5,0.0204,1.6
+session_out_time,feb,jan,D_minus_Stime_Ltime,DT,0.9411,0.8922,0.8844,0.0022,0.8883,19648,2375,1062613,2567,0.9924,0.9366,10.2
+session_out_time,feb,jan,D_minus_Stime_Ltime,XGB,0.992,0.8191,0.9885,0.0046,0.8959,21960,4850,1060138,255,0.9995,0.9776,4.6
+within_session_random,feb,feb,Stime_only,DT,0.5348,0.5449,0.0889,0.0193,0.1529,7978,6664,339469,81743,0.7075,0.369,0.5
+within_session_random,feb,feb,Stime_only,XGB,0.6561,0.3051,0.7623,0.45,0.4358,68397,155777,190356,21324,0.7108,0.3726,1.4
